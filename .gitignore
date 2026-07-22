@@ -1,0 +1,17 @@
+# 依赖
+node_modules
+.pnpm-store
+
+# 构建产物
+dist
+.next
+build
+out
+
+# 环境变量
+.env
+.env.local
+
+# 日志、缓存
+*.log
+.DS_Store

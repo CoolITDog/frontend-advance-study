@@ -1,0 +1,24 @@
+{
+  "name": "frontend-advance-study",
+  "private": true,
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev:react": "pnpm dev -F react-deep-demo",
+    "dev:visual": "pnpm dev -F visual-screen",
+    "dev:next": "pnpm dev -F next-admin-server",
+    "lint": "eslint packages/",
+    "format": "prettier --write \"packages/**/*.{ts,tsx,js,jsx,json,css}\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.37.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "prettier": "^3.9.6",
+    "typescript": "^5.8.0"
+  }
+}
