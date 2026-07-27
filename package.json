@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev:react": "pnpm dev -F react-deep-demo",
-    "dev:visual": "pnpm dev -F visual-screen",
-    "dev:next": "pnpm dev -F next-admin-server",
+    "dev:react": "pnpm --filter react-deep-demo dev",
+    "dev:visual": "pnpm --filter visual-screen dev",
+    "dev:next": "pnpm --filter next-admin-server dev",
     "lint": "eslint packages/",
     "format": "prettier --write \"packages/**/*.{ts,tsx,js,jsx,json,css}\""
   },
